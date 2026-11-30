@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto Uzumaki | Personal Brand</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background-color: #1a1a1a;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #ff6b00;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff6b00;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a:hover {
+            color: #ff6b00;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle, #2a1b0e 0%, #121212 70%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #ff6b00;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            color: #cccccc;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: #ff6b00;
+            color: #121212;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff8533;
+            transform: translateY(-2px);
+        }
+
+        /* Sections General */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            color: #ff6b00;
+        }
+
+        /* About Section */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #dddddd;
+        }
+
+        /* Skills / Services Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 3px solid #ff6b00;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background-color: #252525;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #ff6b00;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            background-color: #1a1a1a;
+        }
+
+        .contact p {
+            margin-bottom: 25px;
+            color: #cccccc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0d0d0d;
+            color: #777777;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">NARUTO UZUMAKI</div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">What I Do</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Hi, I'm <span>Naruto Uzumaki</span></h1>
+        <p>Leader, strategist, and relentless problem-solver. I never go back on my word—and I bring that same energy to every project I take on.</p>
+        <a href="#contact" class="btn">Work With Me</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>
+                Based in the Hidden Leaf Village, I specialize in turning big, seemingly impossible visions into reality. 
+                Whether leading large teams through high-stakes challenges or building strong partnerships from the ground up, 
+                my focus is always on resilience, teamwork, and delivering results.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services / Core Strengths Section -->
+    <section id="work">
+        <h2 class="section-title">What I Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Leadership & Strategy</h3>
+                <p>Guiding diverse teams toward a shared mission with clarity, adaptability, and determination.</p>
+            </div>
+            <div class="card">
+                <h3>Team Scaling</h3>
+                <p>Multiplying output and productivity by organizing people and resources where they matter most.</p>
+            </div>
+            <div class="card">
+                <h3>Conflict Resolution</h3>
+                <p>Bridging gaps between opposing sides to build lasting alliances and collaborative solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Have a big project or a tough challenge? Send a message and let's get started.</p>
+        <a href="mailto:naruto@://example.com" class="btn">Send an Email</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Naruto Uzumaki. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+Use code with caution.
+If you'd like to customize this further, let me know:
+• Your real industry or profession (e.g., designer, developer, consultant)
+• Any specific sections you want added (such as a portfolio gallery, testimonials, or a working contact form)
+• Your preferred color scheme
+I can update the code to match your exact brand.
